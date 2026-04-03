@@ -1,0 +1,111 @@
+.skills-section {
+  width: 100%;
+  min-height: 100vh;
+  padding: 80px 0 0 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: none;
+}
+
+.skills-title {
+  color: #aaa;
+  font-size: 1.1rem;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.skills-heading {
+  font-family: 'PoppinsExtraBold', 'Poppins', Arial, sans-serif;
+  font-size: 64px;
+  font-weight: 900;
+  color: #fff;
+  margin: 0 0 48px 0;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.skills-category-row {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto 32px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.skills-category-label {
+  color: #a78bfa;
+  font-family: 'Poppins', Arial, sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+  margin-top: 18px;
+  text-shadow: 0 0 12px #a78bfa, 0 0 24px #23203a;
+  letter-spacing: 1px;
+  display: block;
+}
+
+.skills-category-label.right {
+  align-self: flex-end;
+  margin-top: 0;
+  margin-bottom: 18px;
+}
+
+.skills-icons-row {
+  display: flex;
+  flex-direction: row;
+  gap: 18px;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.skill-hex {
+  width: 140px;
+  height: 140px;
+  background: #2d254a;
+  clip-path: polygon(50% 0%, 95% 25%, 95% 75%, 50% 100%, 5% 75%, 5% 25%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.18s, box-shadow 0.18s;
+  box-shadow: 0 4px 24px 0 rgba(124, 58, 237, 0.10);
+  margin-bottom: 0;
+}
+
+.skill-hex img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 8px #18192a44);
+  transition: transform 0.18s;
+}
+
+.skill-hex:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 32px 0 #7c3aed44;
+  background: #23203a;
+}
+
+.skill-hex-left {
+  box-shadow: 0 8px 32px 0 rgba(124, 58, 237, 0.18), 0 0 32px 0 #23203a;
+  z-index: 1;
+}
+
+.skill-hex-center {
+  transform: scale(1.05);
+  background: rgba(30, 30, 60, 0.8);
+  z-index: 2;
+  box-shadow: 0 8px 32px 0 #2d254a, 0 0 32px 0 #23203a;
+}
+
+.skill-hex-right {
+  box-shadow: 0 8px 32px 0 rgba(124, 58, 237, 0.18), 0 0 32px 0 #23203a;
+  z-index: 1;
+}
+
+

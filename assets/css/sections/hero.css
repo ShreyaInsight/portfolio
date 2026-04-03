@@ -1,0 +1,137 @@
+.hero {
+        font-family: 'PoppinsExtraBold', Arial, sans-serif;
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        min-height: 60vh;
+        padding-top: 100px; /* adjust as needed for header */
+        padding-left: 8vw;  /* adjust for left margin like screenshot */
+        padding-right: 8vw;
+        padding-bottom: 0;
+        background: none;
+        gap: 40px; /* Add space between logo and nav */
+}
+
+.hero-content {
+    display: flex;
+    margin-left: 0;
+    align-items: flex-start;
+    gap: 1px;
+    z-index: 2;
+    max-width: 1200px;
+}
+
+.hero-bg {
+    background-image: url('https://www.sunnypatel.net/assets/herobg-ecbfddc8.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 32px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-dot {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    aspect-ratio: 1 / 1;
+    background: #7c3aed;
+    border-radius: 50%;
+    margin-right: 24px;
+    vertical-align: middle;
+    position: relative;
+}
+
+.hero-dot::after {
+    content: "";
+    display: block;
+    position: absolute;
+    left: 50%;
+    top: 100%;
+    transform: translateX(-50%);
+    width: 4px;
+    height: 300px; /* Adjust as needed */
+    background: linear-gradient(180deg, #7c3aed 70%, rgba(124,58,237,0.1) 100%);
+    border-radius: 2px;
+    z-index: 0;
+    opacity: 0.7;
+}
+
+.hero h1 {
+  font-family: 'PoppinsExtraBold', sans-serif;
+  font-size: 80px; /* Note: This is the computed size, responsive values might differ */
+  font-weight: 900;
+  color: rgb(255, 255, 255); /* White */
+  line-height: 98px; /* Note: This is the computed line height, responsive values might differ */
+  margin-top: 8px;
+  margin-bottom : 0;
+  /* text-transform and text-decoration are default values, so they are not strictly necessary unless overriding */
+}
+
+h1 span {
+  color: rgb(145, 94, 255); /* A shade of purple */
+  /* The font-size and font-weight are inherited from the parent h1 in this case */
+}
+
+
+.hero-name {
+    color: #915eff;
+    font-weight: 900; /* Extra bold for name */
+}
+
+.hero h2 {
+    font-size: 2.2rem;
+    font-weight: 800; /* Bolder */
+    color: #a78bfa;
+    margin-bottom: 0.5rem;
+}
+
+.highlight.typing-effect {
+    color: #a78bfa;
+    font-weight: 900; /* Bolder for effect */
+}
+
+.hero p {
+    font-size: 2rem;
+    color: #fff;
+    font-weight: 800; /* Bolder */
+    margin-top: 0.5rem;
+    letter-spacing: 0.01em;
+    max-width: 720px;
+}
+
+/* Add this to ensure main content is visible below the fixed header */
+main, .main-content, .content, #main {
+    margin-top: 80px; /* Adjust to match header height */
+}
+
+/* Blinking cursor for typing effect */
+.typing-cursor {
+    display: inline-block;
+    width: 1ch;
+    color: #8f5fff;
+    font-weight: bold;
+    animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0; }
+}
+
+/* Hand wave animation */
+@keyframes handwave {
+    0% { transform: rotate(0deg); }
+    10% { transform: rotate(18deg); }
+    20% { transform: rotate(-12deg); }
+    30% { transform: rotate(18deg); }
+    40% { transform: rotate(-8deg); }
+    50% { transform: rotate(12deg); }
+    60% { transform: rotate(0deg); }
+    100% { transform: rotate(0deg); }
+}
+
+/* Responsive */
+

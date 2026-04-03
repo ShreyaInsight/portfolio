@@ -1,0 +1,10 @@
+@import url('./base/fonts.css');
+@import url('./base/layout.css');
+@import url('./sections/hero.css');
+@import url('./sections/overview.css');
+@import url('./sections/education.css');
+@import url('./sections/work.css');
+@import url('./sections/certifications.css');
+@import url('./sections/skills.css');
+@import url('./sections/projects.css');
+@import url('./sections/contact.css');
